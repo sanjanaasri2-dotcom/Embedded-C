@@ -1,0 +1,11 @@
+#include<stdio.h>
+int main()
+{
+    int a = 20;
+    int*p;
+    p=&a;
+    printf("Before Modification:%d",a);
+    *p=40;
+    printf("\nAfter Modification:%d",a);
+    return 0;
+}
