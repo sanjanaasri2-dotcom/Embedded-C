@@ -1,0 +1,11 @@
+#include<stdio.h>
+int main()
+{
+    int a = 10;
+    int*p;
+    p=&a;
+    printf("value of the variable = %d",a);
+    printf("\naddress of the variable =%p",&a);
+    printf("\nvalue stored in the pointer =%d",*p);
+    return 0;
+}
